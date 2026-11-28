@@ -25,13 +25,43 @@
 // console.error :-Error message ke liye:
 // console.error("Payment failed");
 
-// console.table :- show arry object in table format only work in terminal
-//let student = [{ name: "shubham", course: "java" },{ name: "shm", course: "jva" },{ name: "bham", course: "jav" },];
+// console.table :- show array/object in table format
+let student = [
+    { name: "shubham", course: "JavaScript" },
+    { name: "rahul", course: "React" }
+];
 
 console.log("Hello from external JavaScript");
-
-console.warn("kya hua ");
-
-console.error("nahi");
-
+console.warn("Sample warning message");
+console.error("Sample error message");
 console.table(student);
+
+
+// ==========================================
+// 1. JS vs HTML vs CSS
+// ==========================================
+// HTML = Structure (Haddiyaan / Skeleton of web page)
+// CSS  = Styling (Kapde aur Rang / Skin & Appearance)
+// JS   = Behavior & Logic (Dimag / Brain - user click, API call, interactivity)
+
+
+// ========================================================
+// 2. BROWSER JAVASCRIPT ENGINE & HOW JS RUNS
+// ========================================================
+// Browser me JS code direct machine nahi samajhti. Har browser ke paas ek "JS Engine" hota hai:
+// - Google Chrome & Node.js -> V8 Engine (C++ me likha hua, super fast)
+// - Mozilla Firefox         -> SpiderMonkey
+// - Apple Safari            -> JavaScriptCore (Nitro)
+
+// Execution Flow:
+// 1. Parsing: Code ko tokens me todkar AST (Abstract Syntax Tree) banta hai.
+// 2. Compilation: JIT (Just-In-Time) compiler byte-code aur fast machine code banata hai.
+// 3. Execution: Call Stack me line-by-line execute hota hai.
+
+
+// ==========================================
+// 3. BROWSER DEVTOOLS SHORTCUTS
+// ==========================================
+// - Console kholna: F12 ya Ctrl + Shift + J (Mac: Cmd + Option + J)
+// - Sources Tab: Code me breakpoints lagakar step-by-step debug karne ke liye.
+

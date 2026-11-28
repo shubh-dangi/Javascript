@@ -22,7 +22,8 @@ if (age >= 18) {
 //     // condition false → this runs
 // }
 
-let age = 15;
+age = 15;
+
 
 if (age >= 18) {
     console.log("Adult");
@@ -62,7 +63,7 @@ if (marks >= 90) {
 
 // Example :- 
 
-let age = 20;
+age = 20;
 let hasLicense = true;
 
 if (age >= 18) {
@@ -76,6 +77,65 @@ if (age >= 18) {
 // Structure :- condition ? valueIfTrue : valueIfFalse
 
 // Example :- 
-let age = 20;
+age = 20;
 let result = age >= 18 ? "Adult" : "Minor";
 console.log(result);
+
+
+// ==========================================
+// 6. TRUTHY AND FALSY VALUES
+// ==========================================
+// JavaScript mein har value condition me ya to truthy hoti hai ya falsy.
+
+// ❌ Hamesha FALSY rehne wali values (Total 7 main falsy values):
+// 1. false
+// 2. 0
+// 3. -0
+// 4. "" (empty string)
+// 5. null
+// 6. undefined
+// 7. NaN
+
+console.log("\n--- Testing Falsy Values ---");
+if (!0) console.log("0 is falsy");
+if (!"") console.log("Empty string is falsy");
+if (!null) console.log("null is falsy");
+if (!undefined) console.log("undefined is falsy");
+if (!NaN) console.log("NaN is falsy");
+
+// ✅ Inke alawa BAAKI SAB TRUTHY hain!
+// Special catch: Empty array [] aur empty object {} bhi TRUTHY hote hain!
+if ([]) console.log("[] (empty array) is TRUTHY!");
+if ({}) console.log("{} (empty object) is TRUTHY!");
+if ("0") console.log('"0" (non-empty string) is TRUTHY!');
+
+
+// ==========================================
+// 7. GUARD CLAUSES (EARLY RETURN PATTERN)
+// ==========================================
+// Nested if-else likhne se code messy ho jata hai. Clean code ke liye "Guard Clause" use karte hain.
+
+// ❌ Bad Approach (Deeply Nested):
+function processOrderNested(isPaid, inStock) {
+    if (isPaid) {
+        if (inStock) {
+            console.log("Order processed successfully!");
+        } else {
+            console.log("Item out of stock!");
+        }
+    } else {
+        console.log("Payment not completed!");
+    }
+}
+
+// ✅ Good Approach (Guard Clauses with Early Return):
+function processOrderClean(isPaid, inStock) {
+    if (!isPaid) return console.log("Payment not completed!");
+    if (!inStock) return console.log("Item out of stock!");
+
+    // Main logic running flat and clean:
+    console.log("Order processed successfully!");
+}
+
+processOrderClean(true, true);
+processOrderClean(false, true);

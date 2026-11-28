@@ -160,3 +160,46 @@
 // };
 
 // Symbol advanced topic hai, so abhi main thing yaad rakho: Symbol → unique identifier/value.
+
+
+// ==========================================
+// 8. STRING IMMUTABILITY & COMMON METHODS
+// ==========================================
+// String immutable hoti hai: Ek baar string ban gayi, to uske individual characters change nahi ho sakte.
+
+let greeting = "hello";
+greeting[0] = "H"; // ❌ Ye kaam nahi karega, error bhi nahi dega (silent fail)
+console.log(greeting); // Output: "hello" (change nahi hua!)
+
+// Agar change karna ho, to nayi string re-assign karni padti hai:
+greeting = "H" + greeting.slice(1);
+console.log(greeting); // Output: "Hello"
+
+// Common String Properties & Methods:
+let msg = "  JavaScript Rocks!  ";
+console.log("Length:", msg.length); // 21
+console.log("Index 2:", msg[2]); // J
+console.log("Trimmed:", msg.trim()); // "JavaScript Rocks!" (extra spaces removed)
+console.log("Uppercase:", msg.toUpperCase()); // "  JAVASCRIPT ROCKS!  "
+console.log("Lowercase:", msg.toLowerCase()); // "  javascript rocks!  "
+console.log("Includes 'Script':", msg.includes("Script")); // true
+console.log("Slice (2, 12):", msg.trim().slice(0, 10)); // "JavaScript"
+
+
+// ========================================================
+// 9. PRIMITIVE VS NON-PRIMITIVE (PASS BY VALUE VS REFERENCE)
+// ========================================================
+// Primitives (Stack Memory) -> "Pass by Value" (Original copy safe rehti hai)
+let x = 10;
+let y = x; // y ko x ki VALUE ki copy mili
+y = 20;    // y change kiya, x par koi asar nahi padega
+console.log("x:", x); // 10
+console.log("y:", y); // 20
+
+// Non-Primitives / Reference Types (Heap Memory) -> "Pass by Reference" (Same memory address share karte hain)
+let person1 = { name: "Shubham" };
+let person2 = person1; // person2 ko memory ADDRESS ka reference mila
+person2.name = "Rahul"; // person2 me change kiya toh person1 bhi change ho gaya!
+console.log("person1:", person1.name); // "Rahul"
+console.log("person2:", person2.name); // "Rahul"
+

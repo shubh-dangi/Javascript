@@ -136,3 +136,44 @@ for (let i = 1; i <= 3; i++) {
 }
 
 // `continue outerLoop`:- inner loop ki current execution ko continue nahi karta; directly outer loop ki next iteration par jump karta hai.Ye advanced control - flow technique hai.
+
+
+// ========================================================
+// 10. LOOP PRACTICE PATTERNS & DRILLS (ROADMAP ESSENTIALS)
+// ========================================================
+
+// (A) Multiplication Table of a Number (e.g., Table of 5)
+console.log("\n--- Table of 5 ---");
+let tableNum = 5;
+for (let i = 1; i <= 10; i++) {
+    console.log(`${tableNum} x ${i} = ${tableNum * i}`);
+}
+
+// (B) Sum of 1 to N Numbers (e.g., N = 10 -> 55)
+let N = 10;
+let sum = 0;
+for (let i = 1; i <= N; i++) {
+    sum += i;
+}
+console.log(`\nSum of 1 to ${N} is:`, sum);
+
+// (C) Star Pattern (Pyramid / Half-Pyramid)
+console.log("\n--- Star Half-Pyramid ---");
+let rows = 5;
+for (let i = 1; i <= rows; i++) {
+    let line = "";
+    for (let j = 1; j <= i; j++) {
+        line += "* ";
+    }
+    console.log(line);
+}
+
+// (D) Number Pattern
+console.log("\n--- Number Pattern ---");
+for (let i = 1; i <= rows; i++) {
+    let line = "";
+    for (let j = 1; j <= i; j++) {
+        line += `${j} `;
+    }
+    console.log(line);
+}

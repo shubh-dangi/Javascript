@@ -38,6 +38,15 @@ function sum(a, b) {
 sum(20, 30);
 // Note :- Argument missing ho to ans Undifined ata hai and agr extra argument dete hai to koi error nahi ata hai simple run ho jata hai.
 
+// Default Parameters (ES6) :- Jab caller argument pass na kare ya undefined pass kare, to default safe fallback value set ho jati hai:
+function greetWithDefault(name = "Guest", role = "Viewer") {
+    console.log(`Hello ${name}, your role is ${role}`);
+}
+greetWithDefault("Shubham", "Admin"); // Hello Shubham, your role is Admin
+greetWithDefault();                  // Hello Guest, your role is Viewer
+greetWithDefault("Rahul");           // Hello Rahul, your role is Viewer
+
+
 
 // Return :- return function ke andar se kisi value ko function ke bahar bhejne ke liye use hota hai. return kisi value ko print nahii krta hai.
 // Example :- 
@@ -50,77 +59,81 @@ console.log(Minus);
 
 // Function Extpression :- Function Expression mein hum function ko ek variable ke andar store kar dete hain.
 // Example :- 
-const greet = function () {
+const greetExpression = function () {
     console.log("Hello");
 };
-greet();
+greetExpression();
 
-// Note :- Function Expression ko ham argumrnt and parameter and return ke sath bhi use kr skte hai.
-const add = function (a, b) {
+// Note :- Function Expression ko ham argument and parameter and return ke sath bhi use kr skte hai.
+const addExpression = function (a, b) {
     return a + b;
 };
-console.log(add(10, 20));
+console.log(addExpression(10, 20));
 
 // Anonymous Function :- Aise Function jiske naam na ho.
 // Example :-
-function () {
-    console.log("Hello");
-}
+// function () {
+//     console.log("Hello");
+// }
 
-// Note :- Ye Function aisi jgah likhte hai jo auto matiic call kr deta hai is function ko. 
+// Note :- Ye Function aisi jgah likhte hai jo automatic call kr deta hai is function ko. 
 // Example :- 
 setTimeout(function () {
-    console.log("Hello");
-}, 2000);
+    console.log("Hello from setTimeout");
+}, 500);
 
 // Arrow Function :- => ko arrow bolte hain, isi wajah se iska naam Arrow Function hai.
 // Basic Syntax
-const functionName = () => {
-    // code
-};
+// const functionName = () => {
+//     // code
+// };
 // Example :- 
-const greet = () => {
+const greetArrow1 = () => {
     console.log("Hello");
 };
+greetArrow1();
 
-const greet = (name) => {
+const greetArrow2 = (name) => {
     console.log("Hello " + name);
 };
+greetArrow2("Shubham");
 
-const add = (a, b) => {
+const addArrow1 = (a, b) => {
     return a + b;
 };
-console.log(add(10, 20));
+console.log(addArrow1(10, 20));
 
 // Note :- Agar sirf ek parameter hai, to parentheses hata sakte ho. 
-const greet = name => {
+const greetArrow3 = name => {
     console.log("Hello " + name);
 };
+greetArrow3("Rahul");
 
 // Note :- Agar function ka kaam sirf ek expression return karna hai, to {} aur return hata sakte ho.
-const add = (a, b) => a + b;
+const addArrow2 = (a, b) => a + b;
+console.log(addArrow2(5, 15));
 
 // Hoisting :- Hoisting ka matlab ye hai ki JavaScript kuch declarations ko execution se pehle recognize kar leta hai.
 
-// Function Expression :-  me ye refference error deta hai.
-greet();
-const greet = function () {
+// Function Expression :- me ye reference error deta hai agar declaration se pehle call karein:
+// greetHoisted(); // ❌ ReferenceError: Cannot access before initialization
+const greetHoisted = function () {
     console.log("Hello Bro!");
 };
 
-// Arrow Function :- same as expression functuion.
-greet();
-const greet = () => {
+// Arrow Function :- same as expression function (Cannot call before initialization)
+// greetArrowHoisted(); // ❌ ReferenceError
+const greetArrowHoisted = () => {
     console.log("Hello Bro!");
 };
 
 // Scope = kisi variable ko code ke kis area mein access kiya ja sakta hai.
 // Example :- 
-let name = "Shubham"; //global scoped 
-function greet() {
+name = "Shubham"; //global scoped 
+function greetGlobal() {
     console.log(name);
 }
-greet();
+greetGlobal();
 
 // Function Scoped variable.
 function greet() {
@@ -128,6 +141,18 @@ function greet() {
     console.log(message);
 }
 greet();
+
+// Block Scope vs Function Scope :-
+// let aur const "BLOCK SCOPED" hote hain (sirf { } curly braces ke andar accessible hote hain).
+// var "FUNCTION SCOPED" hota hai (ye { } block se bahar leak ho jata hai).
+{
+    let blockScopedLet = "Accessible only inside this block";
+    const blockScopedConst = "Also only inside this block";
+    var leakedVar = "var leaks OUTSIDE the block!";
+}
+// console.log(blockScopedLet); // ❌ ReferenceError: blockScopedLet is not defined
+console.log(leakedVar); // ✅ Output: "var leaks OUTSIDE the block!"
+
 
 // First-Class Function :- JavaScript mein functions ko values ki tarah treat kiya ja sakta hai.
 // Matlab function ko :- variable mein store kar sakte ho,doosre function ko argument ke roop mein pass kar sakte ho,function se return kar sakte ho,variable ki tarah reference kar sakte ho Isliye JavaScript functions ko first-class citizens kehta hai.
@@ -215,7 +240,7 @@ function repeat(action) {
 repeat(() => {
     console.log("Hello");
 });
-repeat()  // HOF
+// repeat() -> HOF
 // Arrow function → Callback
 
 
@@ -271,7 +296,7 @@ outer();
 
 // Lexical Scope :- Lexical scope ka matlab hai ki variable access ka scope function ke code mein uski position / definition se determine hota hai.
 // Example :-
-let name = "Global";
+name = "Global";
 function outer() {
     let name = "Outer";
     function inner() {
@@ -298,40 +323,37 @@ console.log(increment());
 // IIFE :- Immediately Invoked Function Expression . Function expression jo define hote hi immediately execute ho jaye.
 // Example :- 
 (function () {
-    console.log("Hello");
+    console.log("Hello from IIFE");
 })();
-(function () {
-    console.log("Hello");
-})
-    // Parameters bhi de sakte ho
 
-    (function (name) {
-        console.log("Hello " + name);
-    })("Shubham");
+// Parameters bhi de sakte ho:
+(function (name) {
+    console.log("Hello " + name);
+})("Shubham");
 
 // IIFE historically private scope / create isolated code ke liye commonly use hota tha.Modern JavaScript mein modules aur block scope ki wajah se iska usage kam hua hai, but concept important hai.
 
 
 // this with Normal Functions :- this ki value function ko kaise call kiya gaya hai, us par depend kar sakti hai.
 // Example :-
-const user = {
+const userNormal = {
     name: "Shubham",
     greet: function () {
         console.log(this.name);
     }
 };
-user.greet();
+userNormal.greet();
 // yahan this user object ko refer kar raha hai.
 
 // Arrow Function + this :- Arrow functions ka this normal function jaisa nahi hota.Arrow function apna this create nahi karta.
 // Example :-
-const user = {
+const userArrow = {
     name: "Shubham",
     greet: () => {
         console.log(this.name);
     }
 };
-user.greet();
+userArrow.greet();
 
 // Function Composition :- Do functions ko combine karke ek function ka output doosre function ke input mein de sakte ho.
 // Example :-
@@ -345,10 +367,10 @@ let result = addTen(double(5));
 console.log(result);
 
 // Functions with Objects :- Functions objects ke andar methods ke roop mein bhi use hote hain.
-const user = {
+const userMethod = {
     name: "Shubham",
     greet: function () {
         console.log("Hello " + this.name);
     }
 };
-user.greet();
+userMethod.greet();

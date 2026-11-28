@@ -1,6 +1,7 @@
 //1. ARITHMETIC OPERATORS
 
-Addition :- let a = 10; let b = 5;
+// Addition :-
+let a = 10; let b = 5;
 console.log(a + b);
 // Output: 15
 
@@ -226,6 +227,28 @@ console.log(!false);
 let isLoggedIn = true;
 console.log(!isLoggedIn);
 // Output: false
+
+
+// 5.1 SHORT-CIRCUIT EVALUATION (&& aur ||)
+// Logical operators sirf true/false nahi, actual values bhi return karte hain:
+
+// (A) OR (||) Short-Circuit: Pehli TRUTHY value return karta hai (Default value pattern)
+let userNameInput = "";
+let displayName = userNameInput || "Guest User";
+console.log("Display Name:", displayName); // "Guest User" (kyunki "" falsy hai)
+
+let userRole = "Admin";
+let role = userRole || "Standard";
+console.log("Role:", role); // "Admin" (kyunki "Admin" truthy hai)
+
+// (B) AND (&&) Short-Circuit: Pehli FALSY value return karta hai; agar dono truthy hain to last value
+let hasPermission = true;
+let action = hasPermission && "Access Granted";
+console.log("Action:", action); // "Access Granted"
+
+let isPaid = false;
+let download = isPaid && "Download Invoice";
+console.log("Download:", download); // false (execution stops immediately)
 
 
 
