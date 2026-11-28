@@ -1,4 +1,11 @@
-// Shopping Cart System
+// ==========================================
+// 14. FUNCTION PRACTICE - SHOPPING CART SYSTEM
+// ==========================================
+// Topics Practiced:
+// 1. Cart subtotal, tax calculation and discount functions
+// 2. Free shipping eligibility checker function
+// 3. Order summary receipt generator function
+// ==========================================
 
 console.log("========================================");
 console.log("    🛍️  E-COMMERCE SHOPPING CART SYSTEM");

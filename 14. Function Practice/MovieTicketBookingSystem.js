@@ -1,4 +1,11 @@
-// Movie Ticket & Snacks Booking System using Functions
+// ==========================================
+// 14. FUNCTION PRACTICE - MOVIE TICKET & SNACKS BOOKING
+// ==========================================
+// Topics Practiced:
+// 1. Seat selection & ticket pricing function by category
+// 2. Food & beverages combo calculation function
+// 3. Internet handling fees, discount voucher & ticket print functions
+// ==========================================
 
 console.log("========================================");
 console.log("     🎬 PVR CINEPLEX BOOKING SYSTEM");

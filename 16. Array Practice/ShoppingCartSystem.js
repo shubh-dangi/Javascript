@@ -1,4 +1,11 @@
-// Shopping Cart System using Array Methods
+// ==========================================
+// 16. ARRAY PRACTICE - SHOPPING CART MANAGEMENT
+// ==========================================
+// Topics Practiced:
+// 1. Managing dynamic list of items using push() and splice()
+// 2. Finding items using findIndex() and includes()
+// 3. Calculating total price and tax across cart array using reduce()
+// ==========================================
 
 console.log("========================================");
 console.log("       🛒 E-COMMERCE CART SYSTEM");

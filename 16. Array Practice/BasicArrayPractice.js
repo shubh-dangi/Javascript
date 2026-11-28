@@ -1,4 +1,11 @@
-// Array Practice
+// ==========================================
+// 16. ARRAY PRACTICE - BASIC ARRAY PROBLEMS
+// ==========================================
+// Topics Practiced:
+// 1. Finding maximum and minimum elements in an array
+// 2. Reversing an array and removing duplicates
+// 3. Searching elements using indexOf() and includes()
+// ==========================================
 
 console.log("========================================");
 console.log("       📚 JAVASCRIPT ARRAY PRACTICE");

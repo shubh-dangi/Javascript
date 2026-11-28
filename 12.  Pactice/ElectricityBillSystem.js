@@ -1,3 +1,13 @@
+// ==========================================
+// 12. PRACTICE - ELECTRICITY SLAB BILLING SYSTEM
+// ==========================================
+// Topics Practiced:
+// 1. Tiered unit consumption calculation (Slab 1, 2, 3 pricing)
+// 2. Fixed meter service charges & government duty tax
+// 3. Green energy subsidy deduction logic
+// 4. Bill summary with breakdown per slab
+// ==========================================
+
 const customerName = "Shubham";
 const consumerId = "EB-2026-9978";
 const connectionType = "Domestic";

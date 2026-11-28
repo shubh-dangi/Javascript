@@ -1,3 +1,13 @@
+// ==========================================
+// 12. PRACTICE - HOTEL ROOM BOOKING SYSTEM
+// ==========================================
+// Topics Practiced:
+// 1. Room types (Deluxe, Super Deluxe, Suite) night tariffs
+// 2. Extra bed charges, complimentary breakfast logic & GST
+// 3. Length of stay calculation & seasonal discount rates
+// 4. Check-in and booking confirmation receipt
+// ==========================================
+
 const guestName = "Shubham";
 const bookingId = "HTL-2026-8842";
 const hotelName = "Grand Heritage Resort";

@@ -1,4 +1,11 @@
-// Student Report System
+// ==========================================
+// 14. FUNCTION PRACTICE - STUDENT REPORT CARD SYSTEM
+// ==========================================
+// Topics Practiced:
+// 1. Marks summation and percentage calculation functions
+// 2. Grade determination function based on percentage
+// 3. Formatted academic progress report generator function
+// ==========================================
 
 console.log("========================================");
 console.log("    🏫 STUDENT REPORT CARD SYSTEM");

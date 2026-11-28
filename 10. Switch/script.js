@@ -1,3 +1,15 @@
+// ==========================================
+// 10. SWITCH STATEMENT
+// ==========================================
+// Topics Covered:
+// 1. What is Switch Statement & Basic Syntax
+// 2. Case Matching with Strict Equality (===)
+// 3. break Statement & Fallthrough Effect
+// 4. default Case Handling
+// 5. Grouping Cases (Multiple Cases Sharing Code)
+// 6. Switch Statement vs if-else-if Ladder Comparison
+// ==========================================
+
 // 1. switch :- `switch` multiple exact - value cases ko handle karne ke liye useful hai.
 
 // Syntax:- 
@@ -51,7 +63,7 @@ switch (role) {
 
 // 3. default :- Agar koi `case` match nahi karta, `default` execute hota hai.
 
-let day = 10;
+day = 10;
 
 switch (day) {
     case 1:
@@ -71,7 +83,7 @@ switch (day) {
 
 // Without`break` :-  
 
-let day = 1;
+day = 1;
 
 switch (day) {
     case 1:
@@ -87,7 +99,7 @@ switch (day) {
 // -> Because execution next cases mein ** fall through ** kar sakta hai.
 
 // With`break`
-let day = 1;
+day = 1;
 
 switch (day) {
     case 1:
@@ -126,7 +138,7 @@ switch (color) {
 
 // Example:
 
-let day = 6;
+day = 6;
 
 switch (day) {
 
@@ -141,7 +153,7 @@ switch (day) {
 
 // 7. Multiple String Cases
 
-let role = "manager";
+role = "manager";
 
 switch (role) {
 

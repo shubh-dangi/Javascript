@@ -1,4 +1,11 @@
-// ATM System using Functions
+// ==========================================
+// 14. FUNCTION PRACTICE - MODULAR ATM SYSTEM
+// ==========================================
+// Topics Practiced:
+// 1. Functional modularity: separate functions for checkBalance, deposit, withdraw
+// 2. Function parameters and return values for state updates
+// 3. Error handling with descriptive return messages
+// ==========================================
 
 // Account State
 let accountHolder = "Shubham";

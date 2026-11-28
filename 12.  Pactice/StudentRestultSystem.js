@@ -1,3 +1,13 @@
+// ==========================================
+// 12. PRACTICE - STUDENT RESULT & GRADING SYSTEM
+// ==========================================
+// Topics Practiced:
+// 1. Multi-subject score collection & aggregate total calculation
+// 2. Percentage computation
+// 3. Grade assignment using conditional ladder (A+, A, B, C, Fail)
+// 4. Pass/Fail status evaluation & academic transcript display
+// ==========================================
+
 let studentName = "Shubham";
 let rollNo = 101;
 

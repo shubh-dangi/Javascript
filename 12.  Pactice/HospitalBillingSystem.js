@@ -1,3 +1,13 @@
+// ==========================================
+// 12. PRACTICE - HOSPITAL BILLING SYSTEM
+// ==========================================
+// Topics Practiced:
+// 1. Consultation fees & inpatient room stay calculations (General/ICU)
+// 2. Medicine, pathology lab tests & surgery charges
+// 3. Medical insurance coverage & patient payable balance calculation
+// 4. Hospital discharge summary invoice
+// ==========================================
+
 const patientName = "Shubham";
 const patientId = "MED-2026-9154";
 const hospitalName = "Apollo Multi-Specialty Hospital";

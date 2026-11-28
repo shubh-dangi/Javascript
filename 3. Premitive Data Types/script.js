@@ -1,3 +1,14 @@
+// ==========================================
+// 3. PRIMITIVE DATA TYPES
+// ==========================================
+// Topics Covered:
+// 1. Primitive Data Types Definition & Characteristics
+// 2. 7 Primitive Types: String, Number, BigInt, Boolean, Undefined, Null, Symbol
+// 3. Special Number Values: NaN (Not-a-Number) & Infinity
+// 4. String Immutability & Common Methods (length, toUpperCase, toLowerCase, slice, trim)
+// 5. Primitive vs Non-Primitive: Pass by Value vs Pass by Reference
+// ==========================================
+
 // Primitive Data Types :- Aisi basic value jo JavaScript mein ek single, fundamental value represent karti hai.
 
 // JavaScript ke 7 primitive data types:

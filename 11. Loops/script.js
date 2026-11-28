@@ -1,3 +1,16 @@
+// ==========================================
+// 11. LOOPS
+// ==========================================
+// Topics Covered:
+// 1. What is a Loop (Need for Iteration)
+// 2. for Loop (Initialization, Condition, Increment/Decrement)
+// 3. while Loop
+// 4. do...while Loop & Difference with while Loop
+// 5. Loop Control Statements: break and continue
+// 6. Infinite Loops & Prevention
+// 7. Nested Loops Basics
+// ==========================================
+
 // Loops :- Loop ka use kisi code ko ** repeatedly execute ** karne ke liye hota hai jab tak ek condition satisfy hoti rahe.
 
 // Example :-  Agar `1` se `5` tak numbers print karne hain:

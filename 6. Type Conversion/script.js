@@ -1,3 +1,14 @@
+// ==========================================
+// 6. TYPE CONVERSION
+// ==========================================
+// Topics Covered:
+// 1. Type Conversion Concepts: Explicit vs Implicit Conversion
+// 2. String Conversion: String(val), .toString()
+// 3. Number Conversion: Number(val), parseInt(), parseFloat(), Unary +
+// 4. Boolean Conversion: Boolean(val)
+// 5. Truthy vs Falsy Values in JavaScript
+// ==========================================
+
 // Type Conversion = ek data type ko doosre data type mein convert karna.
 
 // Example: "100"  →  100

@@ -1,4 +1,11 @@
-// Library Management System using Functions
+// ==========================================
+// 14. FUNCTION PRACTICE - LIBRARY MANAGEMENT SYSTEM
+// ==========================================
+// Topics Practiced:
+// 1. Book issue, return and availability checking functions
+// 2. Late return fine calculation function based on overdue days
+// 3. Member checkout records management functions
+// ==========================================
 
 console.log("========================================");
 console.log("     📚 CITY CENTRAL LIBRARY SYSTEM");

@@ -1,3 +1,13 @@
+// ==========================================
+// 12. PRACTICE - CAB RIDE BOOKING SYSTEM
+// ==========================================
+// Topics Practiced:
+// 1. Cab categories (Micro, Mini, Prime, SUV) with variable base rates
+// 2. Distance-based fare calculation & peak surge multiplier
+// 3. Toll taxes, coupon discounts & final fare calculation
+// 4. Ride confirmation summary formatting
+// ==========================================
+
 const customerName = "Shubham";
 const pickupLocation = "Railway Station";
 const dropLocation = "City Airport";

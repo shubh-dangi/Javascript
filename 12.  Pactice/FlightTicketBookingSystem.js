@@ -1,3 +1,13 @@
+// ==========================================
+// 12. PRACTICE - FLIGHT TICKET BOOKING SYSTEM
+// ==========================================
+// Topics Practiced:
+// 1. Cabin class selection (Economy, Premium Economy, Business)
+// 2. Extra baggage weight charges & in-flight meal selection
+// 3. Passenger count multiplication & airport convenience fees
+// 4. Boarding pass details generation
+// ==========================================
+
 const passengerName = "Shubham";
 const bookingReference = "PNR-2026-9482";
 const airlineName = "SkyWings Airlines";

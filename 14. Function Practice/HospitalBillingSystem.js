@@ -1,4 +1,11 @@
-// Hospital Billing & Patient Management System using Functions
+// ==========================================
+// 14. FUNCTION PRACTICE - HOSPITAL BILLING SYSTEM
+// ==========================================
+// Topics Practiced:
+// 1. Independent billing helper functions for rooms, medicines, and doctor fees
+// 2. Insurance claim calculator function
+// 3. Final discharge bill generation function
+// ==========================================
 
 console.log("========================================");
 console.log("   🏥 CITY LIFE MULTI-SPECIALTY HOSPITAL");

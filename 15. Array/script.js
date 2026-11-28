@@ -1,3 +1,17 @@
+// ==========================================
+// 15. ARRAY
+// ==========================================
+// Topics Covered:
+// 1. What is an Array (Ordered Collection, Indices, Length)
+// 2. Array Creation & Accessing Elements
+// 3. Basic Mutator Methods: push(), pop(), shift(), unshift()
+// 4. Slicing & Splicing: slice() vs splice()
+// 5. Searching Elements: indexOf(), includes(), find(), findIndex()
+// 6. Higher-Order Iteration Methods: forEach(), map(), filter(), reduce()
+// 7. Utility Methods: concat(), join(), reverse(), sort(), flat()
+// 8. Array Destructuring & Spread Operator Basics with Arrays
+// ==========================================
+
 // Array :- Array JavaScript mein ek ordered collection hota hai jisme hum ek se zyada values ko ek single variable ke andar store karte hain. Array ke andar ki har value ko "element" kehte hain.
 
 // Hamein Array ki zaroorat kyu hai :- Agar bina array ke multiple students ka data store karna ho:

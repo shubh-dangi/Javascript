@@ -1,3 +1,15 @@
+// ==========================================
+// 1. JS RUNTIME BASIC
+// ==========================================
+// Topics Covered:
+// 1. Script Loading Attributes: Defer vs Async
+// 2. Strict Mode ("use strict") & Error Prevention
+// 3. Console Output Methods: console.log(), console.warn(), console.error(), console.table()
+// 4. Architecture: JavaScript vs HTML vs CSS
+// 5. Browser JS Engine & Execution Flow: AST, JIT Compiler, Call Stack
+// 6. Browser DevTools Shortcuts & Debugging Tips
+// ==========================================
+
 // DEFER :- "HTML complete hone do,phir JS chalao."
 // <script src="a.js" defer></script>
 // ASYNC :- "JS ready hote hi JS chalao."

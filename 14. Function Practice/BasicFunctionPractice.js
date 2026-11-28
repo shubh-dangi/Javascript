@@ -1,4 +1,11 @@
-// Function Practice
+// ==========================================
+// 14. FUNCTION PRACTICE - CORE PRACTICE SET
+// ==========================================
+// Topics Practiced:
+// 1. Function declarations, expressions and arrow functions
+// 2. Palindrome checking, Prime testing, String reversal functions
+// 3. Mathematical utility functions with return values
+// ==========================================
 
 console.log("========================================");
 console.log("       📚 JAVASCRIPT FUNCTION PRACTICE");

@@ -1,4 +1,11 @@
-// Food Delivery System using Functions
+// ==========================================
+// 14. FUNCTION PRACTICE - FOOD DELIVERY SYSTEM
+// ==========================================
+// Topics Practiced:
+// 1. Cart management functions (calculateSubtotal, applyCoupon)
+// 2. Distance-based delivery charge calculation function
+// 3. Complete order processing pipeline using modular functions
+// ==========================================
 
 console.log("========================================");
 console.log("       🍔 CRAVEEXPRESS FOOD DELIVERY");

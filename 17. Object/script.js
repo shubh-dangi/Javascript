@@ -1,3 +1,18 @@
+// ==========================================
+// 17. OBJECT
+// ==========================================
+// Topics Covered:
+// 1. What is an Object (Key-Value Pairs, Entity Representation)
+// 2. Property Access: Dot Notation vs Bracket Notation
+// 3. Adding, Modifying, and Deleting Properties
+// 4. Object Methods & 'this' Keyword
+// 5. Built-in Object Methods: Object.keys(), Object.values(), Object.entries()
+// 6. Object Protection & Copying: Object.freeze(), Object.assign(), Spread Operator (...)
+// 7. Iteration: for...in Loop & Object.hasOwn()
+// 8. Array of Objects (Real-world API Dataset Shape & Manipulation)
+// 9. Optional Chaining (?.) Basics
+// ==========================================
+
 // Object :- Object JavaScript mein key-value pairs ka ek collection hota hai. Array mein hum index (0, 1, 2) se data access karte hain, lekin Object mein hum meaningful "keys" (names) se data access karte hain.
 
 // Hamein Object ki zaroorat kyu hai :-

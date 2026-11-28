@@ -1,4 +1,12 @@
-// Bank Transaction History using Advanced Array Methods
+// ==========================================
+// 16. ARRAY PRACTICE - BANK TRANSACTION SYSTEM
+// ==========================================
+// Topics Practiced:
+// 1. Array of transactions iteration with forEach()
+// 2. Filtering deposits and withdrawals using filter()
+// 3. Calculating total net balance and highest debit using reduce()
+// 4. Transforming statements into formatted strings using map()
+// ==========================================
 
 console.log("========================================");
 console.log("       🏦 BANK TRANSACTION SYSTEM");

@@ -1,4 +1,12 @@
-// ATM System
+// ==========================================
+// 12. PRACTICE - ATM SYSTEM SIMULATION
+// ==========================================
+// Topics Practiced:
+// 1. User PIN authentication & security validation
+// 2. Conditional decision making (if-else & switch)
+// 3. Balance inquiry, Cash deposit & Cash withdrawal operations
+// 4. Input bounds checking & insufficient funds validation
+// ==========================================
 
 let accountHolder = "Shubham";
 let accountNumber = "SBI-889922";

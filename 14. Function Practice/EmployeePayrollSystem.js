@@ -1,4 +1,11 @@
-// Employee Payroll Management System using Functions
+// ==========================================
+// 14. FUNCTION PRACTICE - EMPLOYEE PAYROLL SYSTEM
+// ==========================================
+// Topics Practiced:
+// 1. Modular salary calculation functions (HRA, DA, PF, Gross, Net)
+// 2. Tax slab deduction functions based on annual income
+// 3. Formatted payslip generator function
+// ==========================================
 
 console.log("========================================");
 console.log("   💼 EMPLOYEE PAYROLL MANAGEMENT SYSTEM");

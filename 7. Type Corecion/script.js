@@ -1,3 +1,14 @@
+// ==========================================
+// 7. TYPE COERCION
+// ==========================================
+// Topics Covered:
+// 1. What is Type Coercion (Implicit Automatic Conversion)
+// 2. String Coercion with '+' Operator (String Concatenation Rules)
+// 3. Number Coercion with '-', '*', '/', '%' Arithmetic Operators
+// 4. Boolean Coercion in if-statements & Logical Operations
+// 5. Equality Coercion: Rules of Loose Equality (==)
+// ==========================================
+
 // Type Coercion = JavaScript ka automatically ek type ko doosre type mein convert karna.
 
 // STRING COERCION

@@ -1,3 +1,15 @@
+// ==========================================
+// 9. CONTROL FLOW
+// ==========================================
+// Topics Covered:
+// 1. What is Control Flow & Decision Making
+// 2. if Statement
+// 3. if...else Statement
+// 4. else if Ladder
+// 5. Nested if...else Statements
+// 6. Truthy / Falsy Evaluation in Conditions
+// ==========================================
+
 // 1. if :- Programming mein humein baar-baar decision lena padta hai Agar condition true hai → ye kaam karo.
 
 // Syntax:

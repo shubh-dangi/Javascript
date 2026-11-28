@@ -1,4 +1,12 @@
-// Student Management System using Objects & Arrays
+// ==========================================
+// 18. OBJECT PRACTICE - STUDENT MANAGEMENT SYSTEM
+// ==========================================
+// Topics Practiced:
+// 1. Student entities modeled as JavaScript objects with nested properties
+// 2. Adding object methods for calculating percentage and pass status
+// 3. Managing arrays of student objects (searching, filtering top performers)
+// 4. Object iteration using for...in and Object.keys()
+// ==========================================
 
 console.log("========================================");
 console.log("       🎓 STUDENT MANAGEMENT SYSTEM");

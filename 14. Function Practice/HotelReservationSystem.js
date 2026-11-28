@@ -1,4 +1,11 @@
-// Hotel Reservation System using Functions
+// ==========================================
+// 14. FUNCTION PRACTICE - HOTEL RESERVATION SYSTEM
+// ==========================================
+// Topics Practiced:
+// 1. Room tariff calculator function by type and nights
+// 2. Add-on services calculator function
+// 3. Tax computation and final booking voucher generator
+// ==========================================
 
 console.log("========================================");
 console.log("    🏨 GRAND HERITAGE HOTEL & RESORT");

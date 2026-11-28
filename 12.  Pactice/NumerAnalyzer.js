@@ -1,3 +1,13 @@
+// ==========================================
+// 12. PRACTICE - NUMBER MATHEMATICAL ANALYZER
+// ==========================================
+// Topics Practiced:
+// 1. Even vs Odd number checking
+// 2. Prime number detection using loops
+// 3. Factorial computation using iteration
+// 4. Fibonacci sequence generation & digits sum
+// ==========================================
+
 // Number Analyzer
 
 let start = 1;

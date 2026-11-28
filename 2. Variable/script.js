@@ -1,3 +1,14 @@
+// ==========================================
+// 2. VARIABLE
+// ==========================================
+// Topics Covered:
+// 1. What is a Variable (Memory Container & Reference)
+// 2. Variable Declaration Keywords: var, let, const
+// 3. Reassignment vs Redeclaration Rules
+// 4. Scope Comparison (Function Scope vs Block Scope)
+// 5. Variable Naming Rules & Best Practices (CamelCase)
+// ==========================================
+
 // variable :-Variable ek named container/reference hai jiske through hum program mein kisi value ko store aur later access karte hain.
 
 // Variable mein different types ki values ho sakti hain:

@@ -1,3 +1,13 @@
+// ==========================================
+// 12. PRACTICE - FOOD DELIVERY ORDER SYSTEM
+// ==========================================
+// Topics Practiced:
+// 1. Restaurant dish selection & quantity calculation
+// 2. Delivery distance fee slabs & packaging charges
+// 3. Promo code discount verification (percentage & cap limits)
+// 4. Final checkout summary printing
+// ==========================================
+
 const customerName = "Shubham";
 const restaurantName = "Burger House";
 

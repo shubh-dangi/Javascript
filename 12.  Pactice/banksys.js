@@ -1,3 +1,13 @@
+// ==========================================
+// 12. PRACTICE - BANK MANAGEMENT SYSTEM
+// ==========================================
+// Topics Practiced:
+// 1. Account state management & user profile tracking
+// 2. Transaction types: Deposit, Withdrawal, Transfer
+// 3. Loops and conditional rules for multi-step bank actions
+// 4. Detailed statement / receipt printing
+// ==========================================
+
 let accountName = "";
 let balance = 0;
 let accountCreated = false;

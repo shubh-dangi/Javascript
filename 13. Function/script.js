@@ -1,3 +1,18 @@
+// ==========================================
+// 13. FUNCTION
+// ==========================================
+// Topics Covered:
+// 1. What is a Function (Code Reusability & Modularity)
+// 2. Function Declaration vs Function Expression
+// 3. Arrow Functions (() => {}) Syntax & Features
+// 4. Function Parameters vs Arguments
+// 5. Default Parameters in Functions
+// 6. return Statement & Value Returning
+// 7. Scope: Global Scope, Function Scope & Block Scope
+// 8. Anonymous Functions & Immediately Invoked Function Expressions (IIFE)
+// 9. Callback Functions Basics & Higher-Order Functions Intro
+// ==========================================
+
 // Function :- Function JavaScript mein code ka ek reusable block hota hai jo ek specific task perform karta hai.
 
 // Syntax and Structure :-

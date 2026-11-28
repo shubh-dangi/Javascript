@@ -1,3 +1,19 @@
+// ==========================================
+// 5. OPERATORS
+// ==========================================
+// Topics Covered:
+// 1. Arithmetic Operators (+, -, *, /, %, **)
+// 2. Pre-increment (++a) vs Post-increment (a++) & Decrement (--a, a--)
+// 3. Assignment Operators (=, +=, -=, *=, /=, %=)
+// 4. Comparison Operators (==, ===, !=, !==, >, <, >=, <=)
+// 5. Strict Equality (===) vs Loose Equality (==)
+// 6. Logical Operators (AND &&, OR ||, NOT !)
+// 7. Short-Circuit Evaluation (&& and ||)
+// 8. Ternary / Conditional Operator (? :)
+// 9. Bitwise Operators Basics (&, |, ^, ~, <<, >>)
+// 10. Operator Precedence & Associativity
+// ==========================================
+
 //1. ARITHMETIC OPERATORS
 
 // Addition :-

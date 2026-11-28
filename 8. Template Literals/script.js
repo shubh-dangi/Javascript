@@ -1,3 +1,14 @@
+// ==========================================
+// 8. TEMPLATE LITERALS
+// ==========================================
+// Topics Covered:
+// 1. What are Template Literals (Backtick `` syntax)
+// 2. String Interpolation (${variable} / ${expression})
+// 3. Multi-line Strings without \n
+// 4. Expression & Calculation Evaluation inside ${}
+// 5. Comparison: Template Literals vs Traditional String Concatenation (+)
+// ==========================================
+
 // TEMPLATE LITERALS :- Template Literals JavaScript mein strings banane ka modern aur powerful way hai.
 // Template Literal ke liye BACKTICKS (` `) use hote hain.
 // Example: let name = "Shubham";

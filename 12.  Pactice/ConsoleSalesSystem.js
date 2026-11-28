@@ -1,3 +1,13 @@
+// ==========================================
+// 12. PRACTICE - CONSOLE SALES & POS SYSTEM
+// ==========================================
+// Topics Practiced:
+// 1. Product catalog, inventory stock check & pricing
+// 2. Subtotal calculation across multiple purchased items
+// 3. GST / Sales tax addition & promotional discounts
+// 4. Formatted invoice / billing receipt generation
+// ==========================================
+
 let customerName = "Shubham";
 let customerCategory = "Premium";
 
