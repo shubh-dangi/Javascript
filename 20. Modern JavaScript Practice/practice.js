@@ -7,24 +7,15 @@
 // Topic 3: Rest Parameters (Q17 - Q21)
 // Topic 4: Optional Chaining (Q22 - Q26)
 // Topic 5: Nullish Coalescing (Q27 - Q30)
-// Topic 6: Default Parameters (Q31 - Q34)
-// Topic 7: for...of Loop (Q35 - Q38)
-// Topic 8: for...in Loop (Q39 - Q42)
-// Topic 9: Map Data Structure (Q43 - Q49)
-// Topic 10: Set Data Structure (Q50 - Q56)
-// Topic 11: ES Modules (Q57 - Q60)
-// Total Questions: 60 (Arranged Easy to Hard)
+// Topic 6: Default Parameters (Q31 - Q33)
+// Topic 7: Set Data Structure (Q34 - Q35)
+// Total Questions: 35 (Arranged Easy to Hard)
 // ==========================================
 
 // Instructions:
 // - Har question ke niche apna code likhein.
 // - Solutions include nahi hain, khud attempt karein.
 // - Questions easy se difficult order mein arranged hain.
-
-console.log("========================================");
-console.log("   📚 MODERN JAVASCRIPT PRACTICE SET");
-console.log("========================================\n");
-
 
 // ==========================================
 // TOPIC 1: DESTRUCTURING (10 Questions)
@@ -35,7 +26,10 @@ console.log("========================================\n");
 // Input: const colors = ["Red", "Green", "Blue", "Yellow"];
 // Expected Output: primary -> "Red", secondary -> "Green"
 // Write your code here:
-
+const colors = ["Red", "Green", "Blue", "Yellow"];
+const [primary, secondary, ,] = colors;
+console.log("Primary color :- ", primary);
+console.log("Secondary color :- ", secondary);
 
 
 // Q2 (Easy):
@@ -43,7 +37,10 @@ console.log("========================================\n");
 // Input: const scores = [95, 82, 74, 60];
 // Expected Output: firstScore -> 95, thirdScore -> 74
 // Write your code here:
-
+const scores = [95, 82, 74, 60];
+const [first, , third,] = scores;
+console.log("First :- ", first);
+console.log("Third :- ", third);
 
 
 // Q3 (Easy):
@@ -51,7 +48,9 @@ console.log("========================================\n");
 // Input: let a = 5, b = 10;
 // Expected Output: a -> 10, b -> 5
 // Write your code here:
-
+let a = 5, b = 10;
+[a, b] = [b, a];
+console.log(a, b);
 
 
 // Q4 (Easy):
@@ -59,6 +58,14 @@ console.log("========================================\n");
 // Input: const student = { name: "Rohan", age: 21, rollNo: 105, course: "BCA" };
 // Expected Output: name -> "Rohan", age -> 21
 // Write your code here:
+const student = {
+    name: "Rohan",
+    age: 21,
+    rollNo: 105,
+    course: "BCA"
+};
+const { name, age } = student;
+console.log(`Name :- ${name} and Age :- ${age}`);
 
 
 
@@ -67,7 +74,12 @@ console.log("========================================\n");
 // Input: const item = { title: "Wireless Mouse", price: 799 };
 // Expected Output: title -> "Wireless Mouse", price -> 799, inStock -> true
 // Write your code here:
-
+const item = {
+    title: "Wireless Mouse",
+    price: 799
+};
+const { title, price, inStock = true } = item;
+console.log(`Title :- ${title} and Price :- ${price} and InStock :- ${inStock}`);
 
 
 // Q6 (Medium):
@@ -75,7 +87,12 @@ console.log("========================================\n");
 // Input: const account = { user_id: "USR-99", user_email: "test@domain.com" };
 // Expected Output: id -> "USR-99", email -> "test@domain.com"
 // Write your code here:
-
+const account = {
+    user_id: "USR-99",
+    user_email: "test@domain.com"
+};
+const { user_id: id, user_email: email } = account;
+console.log(`User Id :- ${id} and User Email :- ${email}`);
 
 
 // Q7 (Medium):
@@ -92,6 +109,19 @@ console.log("========================================\n");
 // };
 // Expected Output: city -> "Indore", pincode -> 452001
 // Write your code here:
+const userProfile = {
+    id: 1,
+    username: "shubham_d",
+    location: {
+        city: "Indore",
+        state: "MP",
+        pincode: 452001
+    }
+};
+const { location: { city, pincode } } = userProfile;
+
+console.log("City :- ", city);
+console.log("Pincode :- ", pincode);
 
 
 
@@ -100,7 +130,13 @@ console.log("========================================\n");
 // Input: displayProductInfo({ title: "Keyboard", price: 1200 })
 // Expected Output: "Product: Keyboard | Price: ₹1200 | Brand: Generic"
 // Write your code here:
+function displayProductInfo({ title, price, brand = "generic" }) {
+    console.log("Product :- ", title);
+    console.log("Price :- ", price);
+    console.log("Brand :- ", brand);
+}
 
+displayProductInfo({ title: "Keyboard", price: 1200 });
 
 
 // Q9 (Hard):
@@ -108,7 +144,10 @@ console.log("========================================\n");
 // Input: const config = [101, [88, 99], { role: "admin" }];
 // Expected Output: specialVal -> 99, userRole -> "admin"
 // Write your code here:
-
+const config = [101, [88, 99], { role: "admin" }];
+const [, [, specialVal], { role: userRole }] = config;
+console.log("specialVal :- ", specialVal);
+console.log("userRole :- ", userRole);
 
 
 // Q10 (Hard):
@@ -116,8 +155,14 @@ console.log("========================================\n");
 // { orderId: "ORD-123", customer: { name: "Anjali" }, items: ["Book", "Pen"] }
 // Destructure orderId, customerName, aur firstItem in a single line or destructuring assignment with default values.
 // Write your code here:
+function processOrder(order) {
+    const { orderId, customer: { name }, items: [firstItem,] } = order;
 
-
+    console.log("Order id :- ", orderId);
+    console.log("Customer Name :- ", name);
+    console.log("First Item :- ", firstItem);
+}
+processOrder({ orderId: "ORD-123", customer: { name: "Anjali" }, items: ["Book", "Pen"] });
 
 
 // ==========================================
@@ -128,7 +173,11 @@ console.log("========================================\n");
 // Spread operator ka use karke 'fruits' array ki shallow copy 'fruitsCopy' banao aur check karo ki original array mutate na ho.
 // Input: const fruits = ["Apple", "Banana", "Orange"];
 // Write your code here:
-
+const fruits = ["Apple", "Banana", "Orange"];
+const newcopy = [...fruits];
+newcopy.push("hello");
+console.log(fruits);
+console.log(newcopy);
 
 
 // Q12 (Easy):
@@ -136,7 +185,10 @@ console.log("========================================\n");
 // Input: const boys = ["Aman", "Rohan"]; const girls = ["Pooja", "Sneha"];
 // Expected Output: ["Aman", "Rohan", "Pooja", "Sneha"]
 // Write your code here:
-
+const boys = ["Aman", "Rohan"];
+const girls = ["Pooja", "Sneha"];
+const allStudents = [...boys, ...girls];
+console.log(allStudents);
 
 
 // Q13 (Medium):
@@ -144,14 +196,24 @@ console.log("========================================\n");
 // Input: const middleNumbers = [10, 20, 30];
 // Expected Output: [0, 10, 20, 30, 100]
 // Write your code here:
-
+const middleNumbers = [10, 20, 30];
+const newone = [0, ...middleNumbers, 100];
+console.log(newone);
 
 
 // Q14 (Medium):
 // Spread operator use karke ek object 'settings' ki clone copy banao aur clone copy mein 'theme' ko 'dark' se update karo bina original ko change kiye.
 // Input: const settings = { theme: "light", volume: 80 };
 // Write your code here:
-
+const settings = {
+    theme: "dark",
+    volume: 56
+};
+const newc = { ...settings };
+newc.theme = "Light";
+newc.volume = 100;
+console.log(settings);
+console.log(newc);
 
 
 // Q15 (Medium):
@@ -161,14 +223,25 @@ console.log("========================================\n");
 // const userCustomConfig = { port: 5000, debug: true };
 // Expected Output: { host: "localhost", port: 5000, debug: true }
 // Write your code here:
-
+const defaultConfig = {
+    host: "localhost",
+    port: 3000, debug: false
+};
+const userCustomConfig = {
+    port: 5000,
+    debug: true
+};
+const newset = { ...defaultConfig, ...userCustomConfig };
+console.log(newset);
 
 
 // Q16 (Hard):
 // Ek array of numbers `[14, 52, 98, 31, 7]` ka maximum aur minimum number find karo `Math.max` aur `Math.min` mein Spread Operator pass karke.
 // Expected Output: Max: 98, Min: 7
 // Write your code here:
-
+let arr = [14, 52, 98, 31, 7];
+console.log("Min :- ", Math.min(...arr));
+console.log("Max :- ", Math.max(...arr));
 
 
 
@@ -180,21 +253,43 @@ console.log("========================================\n");
 // Ek function 'sumAll(...numbers)' banao jo chahe kitne bhi numbers pass kiye jayein, unka total sum return kare.
 // Example: sumAll(1, 2, 3, 4, 5) -> 15
 // Write your code here:
+function sumAll(...numbers) {
+    let sum = 0;
+    for (let num of numbers) {
+        sum += num;
+    }
+    console.log("Sum :- ", sum);
+}
 
+sumAll(1, 2, 3, 4, 5, 6, 7, 8, 9, 10);
 
 
 // Q18 (Easy):
 // Rest parameter ka use karke ek function 'countArguments(...args)' banao jo total kitne arguments pass huye hain wo count return kare.
 // Example: countArguments("a", "b", "c") -> 3
 // Write your code here:
-
+function countArguments(...args) {
+    let count = 0;
+    for (let arg in args) {
+        count++;
+    }
+    console.log("Arguments :- ", count);
+}
+countArguments('a', 'bv', 'vb');
 
 
 // Q19 (Medium):
 // Ek function 'multiplyByFactor(factor, ...nums)' banao jisme pehla argument multiplier ho, aur baki sabhi numbers ko us multiplier se multiply karke new array return kare.
 // Example: multiplyByFactor(2, 5, 10, 15) -> [10, 20, 30]
 // Write your code here:
-
+function multiplyByFactor(factor, ...nums) {
+    let newaw = [];
+    for (let n of nums) {
+        newaw.push(factor * n);
+    }
+    return newaw;
+}
+console.log(multiplyByFactor(12, 3, 4, 5, 3, 4, 5, 6));
 
 
 // Q20 (Medium):
@@ -202,13 +297,28 @@ console.log("========================================\n");
 // Input: const colors = ["Red", "Blue", "Green", "Yellow", "Purple"];
 // Expected Output: first -> "Red", second -> "Blue", otherItems -> ["Green", "Yellow", "Purple"]
 // Write your code here:
+const colors1 = ["Red", "Blue", "Green", "Yellow", "Purple"];
+const [first1, second1, ...otherItems] = colors1;
+console.log("First :- ", first1);
+console.log("Second :- ", second1);
+console.log("Other Items :- ", otherItems);
 
 
 
 // Q21 (Hard):
 // Ek function 'printLeaderboard(winner, runnerUp, ...participants)' banao jo winner, runnerUp aur baki participants ki formatted string print kare. Agar koi participant na ho to safe message de.
 // Write your code here:
+function printLeaderboard(winner, runnerUp, ...participants) {
+    console.log(`Winner :- ${winner}`);
+    console.log(`Runner Up :- ${runnerUp}`);
 
+    if (participants.length === 0) {
+        console.log("No other participants.");
+    } else {
+        console.log(`Other Participants :- ${participants.join(", ")}`);
+    }
+}
+printLeaderboard("Aman", "Rohan", "Pooja", "Sneha", "Rahul");
 
 
 
@@ -221,7 +331,8 @@ console.log("========================================\n");
 // Input: const user = { id: 101, profile: null };
 // Expected Output: undefined
 // Write your code here:
-
+const user = { id: 101, profile: null };
+console.log("Profile :- ", user.profile?.avtar);
 
 
 // Q23 (Easy):
@@ -229,7 +340,8 @@ console.log("========================================\n");
 // Input: const order = { orderId: "A1" };
 // Expected Output: undefined (bina TypeError crash ke)
 // Write your code here:
-
+const order = { orderId: "A1" };
+console.log("Zipcode :- ", order?.shipping?.address?.zipcode);
 
 
 // Q24 (Medium):
@@ -237,7 +349,10 @@ console.log("========================================\n");
 // Input 1: const emp1 = { name: "Vikas", calculateBonus: () => 5000 };
 // Input 2: const emp2 = { name: "Suresh" };
 // Write your code here:
-
+const emp1 = { name: "Vikas", calculateBonus: () => 5000 };
+const emp2 = { name: "Suresh" };
+console.log("value1 :- ", emp1.calculateBonus());
+console.log("Value2 :- ", emp2?.calculateBonus);
 
 
 // Q25 (Medium):
@@ -245,7 +360,8 @@ console.log("========================================\n");
 // Input: const list = [{ title: "Item 1" }, { title: "Item 2" }];
 // Target: list?.[5]?.title
 // Write your code here:
-
+const list = [{ title: "Item 1" }, { title: "Item 2" }];
+console.log("List 5 :- ", list?.[5]?.title);
 
 
 // Q26 (Hard):
@@ -254,19 +370,25 @@ console.log("========================================\n");
 // Test Case 2: {} -> "City Not Available"
 // Test Case 3: null -> "City Not Available"
 // Write your code here:
-
+function getCitySafe(person) {
+    return person?.address?.city;
+}
+console.log("City :- ", getCitySafe({ address: { city: "Bhopal" } }));
+console.log("City :- ", getCitySafe({}));
+console.log("City :- ", getCitySafe(null));
 
 
 
 // ==========================================
 // TOPIC 5: NULLISH COALESCING (4 Questions)
 // ==========================================
-
 // Q27 (Easy):
 // Nullish coalescing operator (`??`) ka use karke ek variable `userInput` ko fallback value "Default Value" assign karo jab `userInput` null ya undefined ho.
 // Input: let userInput = null;
 // Write your code here:
-
+let userInput = null;
+userInput = userInput ?? "Default Value";
+console.log(userInput);
 
 
 // Q28 (Medium):
@@ -275,244 +397,91 @@ console.log("========================================\n");
 // With || : ?
 // With ?? : ?
 // Write your code here:
-
+const score = 0;
+console.log("With || :", score || 10);
+console.log("With ?? :", score ?? 10);
 
 
 // Q29 (Medium):
 // Ek user preference object hai: `{ timeout: 0, showNotifications: false }`.
 // Nullish coalescing se timeout ki default value 30 seconds set karo bina 0 value ko lose kiye.
 // Write your code here:
-
+const userPreference = {
+    timeout: 0,
+    showNotifications: false
+};
+const timeout = userPreference.timeout ?? 30;
+console.log(timeout);
 
 
 // Q30 (Hard):
 // Ek configuration function 'setupServer(options)' banao jo port aur maxConnections handle kare:
 // Port default 8080 hona chahiye agar options.port undefined/null ho (dhyan rahe agar user 0 pass kare to 0 valid mana jaye).
 // Write your code here:
-
+function setupServer(options) {
+    const port = options.port ?? 8080;
+    const maxConnections = options.maxConnections ?? 100;
+    console.log("Port :- ", port);
+    console.log("Max Connections :- ", maxConnections);
+}
+setupServer({ port: 0, maxConnections: 50 });
 
 
 
 // ==========================================
-// TOPIC 6: DEFAULT PARAMETERS (4 Questions)
+// TOPIC 6: DEFAULT PARAMETERS (3 Questions)
 // ==========================================
 
 // Q31 (Easy):
 // Ek function 'greet(name = "Friend")' banao jo name pass na karne par "Hello, Friend!" return kare.
 // Write your code here:
-
+function greet(name = "friend") {
+    console.log("Hello ,", name);
+}
+greet();
+greet('shubham');
 
 
 // Q32 (Easy):
 // Ek function 'calculateArea(length, width = length)' banao. Agar width na di jaye to use square maan kar area calculate kare.
 // Example: calculateArea(5) -> 25, calculateArea(5, 4) -> 20
 // Write your code here:
+function calculateArea(length, width = length) {
+    console.log(length * width);
+}
+calculateArea(10);
 
 
-
-// Q33 (Medium):
-// Ek function 'applyDiscount(price, discountPercent = 10, tax = 5)' banao jo discount apply kare aur tax add karke final amount return kare.
-// Write your code here:
-
-
-
-// Q34 (Hard):
+// Q33 (Hard):
 // Default parameter mein function call ya expression use karo: Ek function 'createUser(name, id = generateId())' banao jisme agar id na di jaye to automatically random ID generate ho.
 // Write your code here:
-
-
-
-
-// ==========================================
-// TOPIC 7: for...of LOOP (4 Questions)
-// ==========================================
-
-// Q35 (Easy):
-// Ek array of numbers `[10, 20, 30, 40]` ke sabhi elements ko `for...of` loop use karke console par print karo.
-// Write your code here:
-
-
-
-// Q36 (Easy):
-// String `"JAVASCRIPT"` ke har character ko `for...of` loop se iterate karo aur count karo ki total kitne characters hain.
-// Write your code here:
-
-
-
-// Q37 (Medium):
-// Diye gaye array `[12, -5, 20, -3, 8]` se sirf positive numbers ka sum `for...of` loop se calculate karo.
-// Expected Output: 40
-// Write your code here:
-
-
-
-// Q38 (Hard):
-// `for...of` loop ke sath `entries()` method use karke array ke elements ke index aur value dono ek sath print karo.
-// Input: const tasks = ["Study", "Gym", "Coding"];
-// Expected Output: "Index 0: Study", "Index 1: Gym", "Index 2: Coding"
-// Write your code here:
-
+function createUser(name, id = generateId()) {
+    console.log("Your Id is :- ", name + id);
+}
+function generateId() {
+    return parseInt(Math.random() * 10000);
+}
+createUser("ranudd");
+createUser("shubha", 2030);
 
 
 
 // ==========================================
-// TOPIC 8: for...in LOOP (4 Questions)
+// TOPIC 7: SET (2 Questions)
 // ==========================================
 
-// Q39 (Easy):
-// Ek object `user = { name: "Aman", age: 24, city: "Indore" }` ki saari keys `for...in` loop se print karo.
-// Write your code here:
-
-
-
-// Q40 (Easy):
-// `for...in` loop use karke object ki sabhi properties aur unki corresponding values ko `${key} -> ${value}` format mein print karo.
-// Write your code here:
-
-
-
-// Q41 (Medium):
-// Ek object ke saare numeric values ka sum `for...in` loop aur `typeof` check se calculate karo.
-// Input: const cart = { apples: 50, bananas: 30, storeName: "FreshMart", grapes: 70 };
-// Expected Output: Total numeric sum = 150
-// Write your code here:
-
-
-
-// Q42 (Hard):
-// Ek function 'countProperties(obj)' banao jo `for...in` loop se kisi bhi object ki total keys ka count return kare bina `Object.keys()` use kiye.
-// Write your code here:
-
-
-
-
-// ==========================================
-// TOPIC 9: MAP (7 Questions)
-// ==========================================
-
-// Q43 (Easy):
-// Ek new Map banao jiska naam 'capitalMap' ho. Isme 3 countries ke naam as key aur unke capital cities as value `set()` karo.
-// Example: "India" -> "New Delhi", "France" -> "Paris", "Japan" -> "Tokyo"
-// Write your code here:
-
-
-
-// Q44 (Easy):
-// Upar banaye gaye 'capitalMap' se "India" ka capital `get()` method se retrieve karke print karo.
-// Write your code here:
-
-
-
-// Q45 (Easy):
-// `has()` method ka use karke check karo ki capitalMap mein "Germany" exist karta hai ya nahi.
-// Write your code here:
-
-
-
-// Q46 (Medium):
-// Map mein non-string key use karo: Ek object `{ id: 1 }` ko as key use karke uske corresponding user details value set karo.
-// Write your code here:
-
-
-
-// Q47 (Medium):
-// Map se ek key ko `delete()` karo aur check karo ki `size` property par kya effect padta hai.
-// Write your code here:
-
-
-
-// Q48 (Medium):
-// `forEach()` method use karke Map ke saare key-value pairs ko formatted way mein console par print karo.
-// Write your code here:
-
-
-
-// Q49 (Hard):
-// Word frequency counter: Ek array of words `["apple", "banana", "apple", "orange", "banana", "apple"]` lo.
-// Map ka use karke calculate karo ki kaun sa word kitni baar aaya hai.
-// Expected Output: Map { 'apple' => 3, 'banana' => 2, 'orange' => 1 }
-// Write your code here:
-
-
-
-
-// ==========================================
-// TOPIC 10: SET (7 Questions)
-// ==========================================
-
-// Q50 (Easy):
+// Q34 (Easy):
 // Ek new Set banao 'tagsSet' aur usme `add()` method se 3 unique tags add karo ("javascript", "web", "frontend").
 // Write your code here:
+let tagsSet = new Set();
+tagsSet.add("javascript");
+tagsSet.add("web");
+tagsSet.add("frontend");
+console.log(tagsSet);
 
 
 
-// Q51 (Easy):
-// 'tagsSet' mein ek existing tag (duplicate) dobara add karke verify karo ki Set duplicate allow nahi karta.
-// Write your code here:
-
-
-
-// Q52 (Easy):
+// Q35 (Easy):
 // `has()` method se check karo ki "python" Set mein present hai ya nahi.
 // Write your code here:
-
-
-
-// Q53 (Medium):
-// Set se ek element ko `delete()` karo aur Set ka updated `size` check karo.
-// Write your code here:
-
-
-
-// Q54 (Medium):
-// Diye gaye duplicate elements wale array se duplicates remove karke ek naya array banao (Set + Spread operator ka use karke).
-// Input: const duplicates = [1, 2, 3, 2, 4, 1, 5, 3];
-// Expected Output: [1, 2, 3, 4, 5]
-// Write your code here:
-
-
-
-// Q55 (Medium):
-// `for...of` loop use karke Set ke saare unique elements ko iterate karo aur print karo.
-// Write your code here:
-
-
-
-// Q56 (Hard):
-// Do Sets 'setA' aur 'setB' ka Intersection (common elements) find karne ka logic likho.
-// Input: setA = new Set([1, 2, 3, 4]), setB = new Set([3, 4, 5, 6])
-// Expected Result: Set containing [3, 4]
-// Write your code here:
-
-
-
-
-// ==========================================
-// TOPIC 11: ES MODULES (4 Questions)
-// ==========================================
-
-// Q57 (Easy):
-// Named export ka syntax comment form mein likhein jisme do functions `add(a, b)` aur `subtract(a, b)` export ho rahe hon.
-// Write your answer/syntax here:
-
-
-
-// Q58 (Easy):
-// Named import ka syntax likhein jisme upar export kiye gaye `add` aur `subtract` functions ko import kiya ja raha ho.
-// Write your answer/syntax here:
-
-
-
-// Q59 (Medium):
-// Default export ka syntax likhein jisme ek `Calculator` class ya `Logger` function default export ho raha ho. Sath me use import karne ka syntax bhi likhein.
-// Write your answer/syntax here:
-
-
-
-// Q60 (Hard):
-// Ek aisi single import statement ka syntax likhein jisme ek module se uska default export aur sath hi do named exports simultaneously import kiye ja rahe hon.
-// Write your answer/syntax here:
-
-
-console.log("Modern JavaScript Practice questions loaded successfully.");
-console.log("========================================\n");
+console.log("HAi YA nahi :- ", tagsSet.has("python"));

@@ -60,7 +60,10 @@ console.log("\n--- Default Values in Destructuring ---");
 console.log("x :", x); // 100
 console.log("y :", y); // 10
 
-const student = { rollNo: 101, studentName: "Rahul" };
+const student = {
+    rollNo: 101,
+    studentName: "Rahul"
+};
 const { rollNo, studentName, grade = "Pending" } = student;
 console.log(`Student: ${studentName}, Grade: ${grade}`); // Grade: Pending
 
@@ -75,7 +78,6 @@ const { first_name: firstName, user_email: email } = personData;
 console.log("\n--- Renaming Variables ---");
 console.log("Renamed -> firstName:", firstName); // Aman
 console.log("Renamed -> email    :", email);     // aman@example.com
-
 
 
 // ==================== 2. SPREAD OPERATOR (...) ====================
@@ -277,7 +279,6 @@ for (const property in car) {
 // - Map mein key kisi bhi data type ki ho sakti hai (Number, Boolean, Object, Array, Function).
 // - Map insertion order maintain rakhta hai.
 
-console.log("\n--- 9. Map ---");
 
 // (A) Map create karna :
 const userRoles = new Map();
