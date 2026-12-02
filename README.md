@@ -23,4 +23,18 @@ Personal repository for learning and practicing JavaScript concepts from basics 
 17. **Object** - Key-value pairs, property access, object methods, freeze, assign, API dataset shapes
 18. **Object Practice** - Student Management System using nested objects, arrays and methods
 19. **Modern JavaScript** - ES6+ core features: Destructuring, Spread, Rest, Optional Chaining, Nullish Coalescing, Default Params, for...of/in, Map, Set, ES Modules
-20. **Modern JavaScript Practice** - 60 topic-wise practice questions covering all ES6+ modern features
+20. **Modern JavaScript Practice** - 35 topic-wise practice questions covering ES6+ modern features
+21. **Scope, Hoisting and Closures** - Global/Function/Block/Lexical Scope, var/let/const Hoisting, Temporal Dead Zone (TDZ) & Closures
+22. **Scope, Hoisting and Closures Practice** - 30 topic-wise practice questions covering Scope, Hoisting & Closures
+23. **JavaScript OOP** - `this` keyword, call/apply/bind, Constructor Functions, Prototypes & Prototype Chain, ES6 Classes, Private Fields (`#`), Inheritance (`extends`, `super`) & Static Methods
+24. **JavaScript OOP Practice** - 30 topic-wise practice questions covering `this`, Prototypes, Classes, Inheritance & OOP concepts
+25. **Error Handling & Debugging** - Syntax/Runtime/Logical Errors, `try...catch...finally`, `throw`, Custom Error classes & Breakpoint Debugging
+26. **Error Handling & Debugging Practice** - 30 topic-wise practice questions covering Error types, try/catch/finally, throw, Custom Errors & Debugging
+27. **DOM** - Document Object Model, DOM Tree, Selecting Elements, Text/Attribute/Style manipulation, `classList`, Creating/Removing Elements & DOM Traversal
+28. **DOM Practice** - 30 topic-wise practice questions covering DOM Tree, Selectors, Content/Style/Attribute updates & Traversal
+29. **Events and Forms** - Event Handling (`addEventListener`), Event Object, Event Propagation (Capturing & Bubbling), Event Delegation, Form Handling/Validation, Input/Keyboard/Mouse Events
+30. **Events and Forms Practice** - 30 topic-wise practice questions covering Events, Propagation, Delegation, Forms & Validation
+31. **Asynchronous JavaScript** - Sync vs Async, Callbacks & Callback Hell, Promises & Static Methods (`all`, `allSettled`, `race`, `any`), `async/await`, Event Loop & Timers (`setTimeout`/`setInterval`)
+32. **Asynchronous JavaScript Practice** - 30 topic-wise practice questions covering Callbacks, Promises, async/await, Event Loop & Timers
+33. **Fetch API and Browser Storage** - APIs & HTTP Methods, JSON (`stringify`/`parse`), Fetch API (GET/POST & Error Handling), `localStorage`, `sessionStorage`, Storage Limits & Security
+34. **Fetch API and Browser Storage Practice** - 30 topic-wise practice questions covering APIs, JSON, Fetch GET/POST, Error Handling & Browser Storage
