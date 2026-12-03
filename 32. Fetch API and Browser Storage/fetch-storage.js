@@ -1,5 +1,5 @@
 // ==========================================
-// 33. FETCH API AND BROWSER STORAGE
+// 32. FETCH API AND BROWSER STORAGE
 // ==========================================
 // Topics Covered:
 // 1. What is an API? (Request/Response, Endpoint, HTTP Methods: GET/POST/PUT/PATCH/DELETE)
@@ -15,7 +15,7 @@
 // ==========================================
 
 console.log("========================================");
-console.log("   33. FETCH API AND BROWSER STORAGE");
+console.log("   32. FETCH API AND BROWSER STORAGE");
 console.log("========================================\n");
 
 

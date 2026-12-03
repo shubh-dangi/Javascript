@@ -1,5 +1,5 @@
 // ==========================================
-// 31. ASYNCHRONOUS JAVASCRIPT
+// 30. ASYNCHRONOUS JAVASCRIPT
 // ==========================================
 // Topics Covered:
 // 1. Synchronous JavaScript (Line-by-Line Execution, Blocking Behavior)
@@ -13,7 +13,7 @@
 // ==========================================
 
 console.log("========================================");
-console.log("     31. ASYNCHRONOUS JAVASCRIPT");
+console.log("     30. ASYNCHRONOUS JAVASCRIPT");
 console.log("========================================\n");
 
 

@@ -1,5 +1,5 @@
 // ==========================================
-// 27. DOM (DOCUMENT OBJECT MODEL)
+// 26. DOM (DOCUMENT OBJECT MODEL)
 // ==========================================
 // Topics Covered:
 // 1. What is DOM? (Document Object Model, HTML Source vs DOM)
@@ -14,7 +14,7 @@
 // ==========================================
 
 console.log("========================================");
-console.log("   27. DOM (DOCUMENT OBJECT MODEL)");
+console.log("   26. DOM (DOCUMENT OBJECT MODEL)");
 console.log("========================================\n");
 
 

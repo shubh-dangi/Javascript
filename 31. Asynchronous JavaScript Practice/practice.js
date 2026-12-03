@@ -1,5 +1,5 @@
 // ==========================================
-// 32. ASYNCHRONOUS JAVASCRIPT PRACTICE
+// 31. ASYNCHRONOUS JAVASCRIPT PRACTICE
 // ==========================================
 // Topics Covered in Practice Set:
 // Topic 1: Sync vs Async & Callbacks (Q1 - Q6)
@@ -15,7 +15,7 @@
 // - Solutions include nahi hain, khud attempt karein.
 
 console.log("========================================");
-console.log("  32. ASYNCHRONOUS JAVASCRIPT PRACTICE");
+console.log("  31. ASYNCHRONOUS JAVASCRIPT PRACTICE");
 console.log("========================================\n");
 
 

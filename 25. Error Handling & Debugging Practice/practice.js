@@ -1,5 +1,5 @@
 // ==========================================
-// 26. ERROR HANDLING & DEBUGGING PRACTICE
+// 25. ERROR HANDLING & DEBUGGING PRACTICE
 // ==========================================
 // Topics Covered in Practice Set:
 // Topic 1: Syntax, Runtime & Logical Errors (Q1 - Q7)
@@ -15,7 +15,7 @@
 // - Solutions include nahi hain, khud attempt karein.
 
 console.log("========================================");
-console.log(" 26. ERROR HANDLING & DEBUGGING PRACTICE");
+console.log(" 25. ERROR HANDLING & DEBUGGING PRACTICE");
 console.log("========================================\n");
 
 

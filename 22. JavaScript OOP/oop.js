@@ -1,5 +1,5 @@
 // ==========================================
-// 23. JAVASCRIPT OOP (OBJECT-ORIENTED PROGRAMMING)
+// 22. JAVASCRIPT OOP (OBJECT-ORIENTED PROGRAMMING)
 // ==========================================
 // Topics Covered:
 // 1. 'this' Keyword (Object Method, Standalone Function, 'new', Arrow Function)
@@ -264,5 +264,3 @@ console.log("Static isEven(8) :", MathHelper.isEven(8));   // true
 // Instance bana kar call karne par error aayega:
 const helperObj = new MathHelper();
 // console.log(helperObj.add(5, 5)); // TypeError: helperObj.add is not a function
-
-console.log("\n========================================");

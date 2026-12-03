@@ -1,5 +1,5 @@
 // ==========================================
-// 34. FETCH API AND BROWSER STORAGE PRACTICE
+// 33. FETCH API AND BROWSER STORAGE PRACTICE
 // ==========================================
 // Topics Covered in Practice Set:
 // Topic 1: APIs & JSON Conversion (Q1 - Q6)
@@ -15,7 +15,7 @@
 // - Solutions include nahi hain, khud attempt karein.
 
 console.log("========================================");
-console.log(" 34. FETCH API & STORAGE PRACTICE SET");
+console.log(" 33. FETCH API & STORAGE PRACTICE SET");
 console.log("========================================\n");
 
 

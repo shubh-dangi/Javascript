@@ -1,5 +1,5 @@
 // ==========================================
-// 25. ERROR HANDLING & DEBUGGING
+// 24. ERROR HANDLING & DEBUGGING
 // ==========================================
 // Topics Covered:
 // 1. Syntax Errors (Invalid Grammar, Missing Brackets, Pre-execution Failure)
@@ -13,7 +13,7 @@
 // ==========================================
 
 console.log("========================================");
-console.log("   25. ERROR HANDLING & DEBUGGING");
+console.log("   24. ERROR HANDLING & DEBUGGING");
 console.log("========================================\n");
 
 

@@ -1,5 +1,5 @@
 // ==========================================
-// 24. JAVASCRIPT OOP PRACTICE
+// 23. JAVASCRIPT OOP PRACTICE
 // ==========================================
 // Topics Covered in Practice Set:
 // Topic 1: 'this' Keyword (Q1 - Q4)
@@ -19,7 +19,7 @@
 // - Solutions include nahi hain, khud attempt karein.
 
 console.log("========================================");
-console.log("      24. JAVASCRIPT OOP PRACTICE");
+console.log("      23. JAVASCRIPT OOP PRACTICE");
 console.log("========================================\n");
 
 

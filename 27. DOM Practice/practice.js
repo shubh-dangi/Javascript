@@ -1,5 +1,5 @@
 // ==========================================
-// 28. DOM PRACTICE
+// 27. DOM PRACTICE
 // ==========================================
 // Topics Covered in Practice Set:
 // Topic 1: What is DOM & DOM Tree (Q1 - Q3)
@@ -18,7 +18,7 @@
 // - Solutions include nahi hain, khud attempt karein.
 
 console.log("========================================");
-console.log("          28. DOM PRACTICE");
+console.log("          27. DOM PRACTICE");
 console.log("========================================\n");
 
 

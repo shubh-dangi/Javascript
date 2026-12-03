@@ -6,10 +6,10 @@ A structured, hands-on repository for learning JavaScript from core runtime fund
 
 ## Repository Highlights
 
-- **34 Modules** organized sequentially from basics to browser APIs
-- **Concept + Practice Pairing** for rapid reinforcement (Modules 13–34)
+- **33 Modules** organized sequentially from basics to browser APIs
+- **Concept + Practice Pairing** for rapid reinforcement (Modules 13–33)
 - **25 Console & Modular Mini-Projects** (ATM, Banking, Payroll, Library, Cart, Billing, Reservation systems)
-- **245 Practice Questions** arranged Easy → Hard across Modules 20–34
+- **215 Practice Questions** arranged Easy → Hard across Modules 20–33
 
 ---
 
@@ -50,44 +50,43 @@ A structured, hands-on repository for learning JavaScript from core runtime fund
 | 19 | **Modern JavaScript** | ES6+ Destructuring, Spread, Rest, Optional Chaining (`?.`), Nullish Coalescing (`??`), Default Params, `for...of`/`in`, `Map`, `Set`, ES Modules | [Open](./19.%20Modern%20JavaScript/) |
 | 20 | **Modern JavaScript Practice** | 35 topic-wise practice questions covering ES6+ modern features | [Open](./20.%20Modern%20JavaScript%20Practice/) |
 | 21 | **Scope, Hoisting and Closures** | Global/Function/Block/Lexical scope, `var`/`let`/`const` hoisting, Temporal Dead Zone (TDZ) & closures | [Open](./21.%20Scope,%20Hoisting%20and%20Closures/) |
-| 22 | **Scope, Hoisting and Closures Practice** | 30 practice questions covering Scope, Hoisting & Closures | [Open](./22.%20Scope,%20Hoisting%20and%20Closures%20Practice/) |
-| 23 | **JavaScript OOP** | `this` keyword, `call`/`apply`/`bind`, constructor functions, prototypes & prototype chain, ES6 classes, `#` private fields, `extends`, `super` & `static` | [Open](./23.%20JavaScript%20OOP/) |
-| 24 | **JavaScript OOP Practice** | 30 practice questions covering `this`, Prototypes, Classes, Inheritance & OOP concepts | [Open](./24.%20JavaScript%20OOP%20Practice/) |
-| 25 | **Error Handling & Debugging** | Syntax/Runtime/Logical errors, `try...catch...finally`, `throw`, custom `Error` classes & breakpoint debugging | [Open](./25.%20Error%20Handling%20%26%20Debugging/) |
-| 26 | **Error Handling & Debugging Practice** | 30 practice questions covering error types, `try/catch/finally`, `throw`, custom errors & debugging | [Open](./26.%20Error%20Handling%20%26%20Debugging%20Practice/) |
+| 22 | **JavaScript OOP** | `this` keyword, `call`/`apply`/`bind`, constructor functions, prototypes & prototype chain, ES6 classes, `#` private fields, `extends`, `super` & `static` | [Open](./22.%20JavaScript%20OOP/) |
+| 23 | **JavaScript OOP Practice** | 30 practice questions covering `this`, Prototypes, Classes, Inheritance & OOP concepts | [Open](./23.%20JavaScript%20OOP%20Practice/) |
+| 24 | **Error Handling & Debugging** | Syntax/Runtime/Logical errors, `try...catch...finally`, `throw`, custom `Error` classes & breakpoint debugging | [Open](./24.%20Error%20Handling%20%26%20Debugging/) |
+| 25 | **Error Handling & Debugging Practice** | 30 practice questions covering error types, `try/catch/finally`, `throw`, custom errors & debugging | [Open](./25.%20Error%20Handling%20%26%20Debugging%20Practice/) |
 
 ### Phase 4: Browser DOM, Events, Async & APIs
 
 | # | Topic | Key Concepts Covered | Folder |
 | - | ----- | -------------------- | ------ |
-| 27 | **DOM** | Document Object Model, DOM tree, selecting elements, text/attribute/style updates, `classList`, creating/removing nodes & traversal | [Open](./27.%20DOM/) |
-| 28 | **DOM Practice** | 30 practice questions covering DOM tree, selectors, manipulation & traversal | [Open](./28.%20DOM%20Practice/) |
-| 29 | **Events and Forms** | `addEventListener`, `event` object, propagation (capturing & bubbling), event delegation, form handling/validation, input/keyboard/mouse events | [Open](./29.%20Events%20and%20Forms/) |
-| 30 | **Events and Forms Practice** | 30 practice questions covering events, propagation, delegation, forms & validation | [Open](./30.%20Events%20and%20Forms%20Practice/) |
-| 31 | **Asynchronous JavaScript** | Sync vs Async, callbacks & callback hell, `Promise` & static methods (`all`, `allSettled`, `race`, `any`), `async/await`, Event Loop & timers | [Open](./31.%20Asynchronous%20JavaScript/) |
-| 32 | **Asynchronous JavaScript Practice** | 30 practice questions covering callbacks, Promises, `async/await`, Event Loop & timers | [Open](./32.%20Asynchronous%20JavaScript%20Practice/) |
-| 33 | **Fetch API and Browser Storage** | APIs & HTTP methods, JSON (`stringify`/`parse`), Fetch GET/POST & error handling, `localStorage`, `sessionStorage`, limits & security | [Open](./33.%20Fetch%20API%20and%20Browser%20Storage/) |
-| 34 | **Fetch API and Browser Storage Practice** | 30 practice questions covering APIs, JSON, Fetch, error handling & browser storage | [Open](./34.%20Fetch%20API%20and%20Browser%20Storage%20Practice/) |
+| 26 | **DOM** | Document Object Model, DOM tree, selecting elements, text/attribute/style updates, `classList`, creating/removing nodes & traversal | [Open](./26.%20DOM/) |
+| 27 | **DOM Practice** | 30 practice questions covering DOM tree, selectors, manipulation & traversal | [Open](./27.%20DOM%20Practice/) |
+| 28 | **Events and Forms** | `addEventListener`, `event` object, propagation (capturing & bubbling), event delegation, form handling/validation, input/keyboard/mouse events | [Open](./28.%20Events%20and%20Forms/) |
+| 29 | **Events and Forms Practice** | 30 practice questions covering events, propagation, delegation, forms & validation | [Open](./29.%20Events%20and%20Forms%20Practice/) |
+| 30 | **Asynchronous JavaScript** | Sync vs Async, callbacks & callback hell, `Promise` & static methods (`all`, `allSettled`, `race`, `any`), `async/await`, Event Loop & timers | [Open](./30.%20Asynchronous%20JavaScript/) |
+| 31 | **Asynchronous JavaScript Practice** | 30 practice questions covering callbacks, Promises, `async/await`, Event Loop & timers | [Open](./31.%20Asynchronous%20JavaScript%20Practice/) |
+| 32 | **Fetch API and Browser Storage** | APIs & HTTP methods, JSON (`stringify`/`parse`), Fetch GET/POST & error handling, `localStorage`, `sessionStorage`, limits & security | [Open](./32.%20Fetch%20API%20and%20Browser%20Storage/) |
+| 33 | **Fetch API and Browser Storage Practice** | 30 practice questions covering APIs, JSON, Fetch, error handling & browser storage | [Open](./33.%20Fetch%20API%20and%20Browser%20Storage%20Practice/) |
 
 ---
 
 ## How to Run
 
-### Core JavaScript Modules (1–26, 31–32)
+### Core JavaScript Modules (1–25, 30–31)
 Run directly using [Node.js](https://nodejs.org/):
 
 ```bash
 node "21. Scope, Hoisting and Closures/scope.js"
 ```
 
-### Browser Modules (27–30, 33–34)
+### Browser Modules (26–29, 32–33)
 DOM, Events, and Browser Storage scripts interact with browser APIs (`document`, `window`, `localStorage`, `sessionStorage`). Link the file inside an HTML document and open it in your browser DevTools:
 
 ```html
 <!DOCTYPE html>
 <html lang="en">
   <body>
-    <script src="27. DOM/dom.js"></script>
+    <script src="26. DOM/dom.js"></script>
   </body>
 </html>
 ```
