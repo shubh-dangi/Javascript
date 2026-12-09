@@ -18,11 +18,6 @@
 // - Har question ke niche apna code ya output prediction likhein.
 // - Solutions include nahi hain, khud attempt karein.
 
-console.log("========================================");
-console.log("      23. JAVASCRIPT OOP PRACTICE");
-console.log("========================================\n");
-
-
 // ==========================================
 // TOPIC 1: `this` KEYWORD (Q1 - Q4)
 // ==========================================
@@ -30,7 +25,14 @@ console.log("========================================\n");
 // Q1 (Easy):
 // Ek `book` object banao jisme `title`, `author`, aur ek method `getSummary()` ho jo `this` keyword use karke `"<title> by <author>"` print kare.
 // Write your code here:
-
+const book = {
+    title: "The Art Of Man",
+    author: "Luis Ant",
+    getsumr: function () {
+        console.log("Hello, From Book Author :- ", this.author, " And Title is :- ", this.title);
+    }
+}
+console.log(book.getsumr());
 
 
 // Q2 (Easy):
@@ -45,18 +47,29 @@ console.log("========================================\n");
 // console.log(laptop.getBrand());
 // console.log(extractBrand());
 // Write your answer here:
-
+// undefined
+// dell
 
 
 // Q3 (Medium):
 // Ek `timer` object banao jisme `name: "Countdown"` aur `start()` method ho.
 // `start()` ke andar ek arrow function use karke `this.name` print karo aur dekho arrow function lexical `this` kaise preserve karta hai.
 // Write your code here:
-
+const timer = {
+    name: "Countdown",
+    start: function () {
+        let namenik = () => {
+            console.log(this.name);
+        };
+        return namenik;
+    }
+}
+const result = timer.start();
+result();
 
 
 // Q4 (Hard):
-// Output predict karo (Regular function vs Arrow function as object method):
+// // Output predict karo (Regular function vs Arrow function as object method):
 // const user = {
 //     username: "Shubham",
 //     regularFn: function () {
@@ -69,33 +82,8 @@ console.log("========================================\n");
 // user.regularFn();
 // user.arrowFn();
 // Write your answer here:
-
-
-
-
-// ==========================================
-// TOPIC 2: call(), apply(), AND bind() (Q5 - Q7)
-// ==========================================
-
-// Q5 (Easy):
-// Ek standalone function `introduce(role, city)` banao jo `this.name`, `role` aur `city` print kare.
-// `call()` use karke ise `{ name: "Aman" }` object ke sath invoke karo.
-// Write your code here:
-
-
-
-// Q6 (Medium):
-// Upar banaye gaye `introduce` function ko `apply()` method se `{ name: "Pooja" }` object ke sath call karo, jisme arguments array `["Developer", "Indore"]` ke form mein pass hon.
-// Write your code here:
-
-
-
-// Q7 (Medium):
-// Ek `car` object `{ brand: "Hyundai", speed: 120 }` aur ek function `showSpeed()` banao.
-// `bind()` use karke ek naya function `carSpeed` banao aur baad mein `carSpeed()` ko call karke output print karo.
-// Write your code here:
-
-
+// "Shubham"
+// undefined
 
 
 // ==========================================
@@ -105,13 +93,29 @@ console.log("========================================\n");
 // Q8 (Easy):
 // Ek `Mobile(brand, price)` constructor function banao aur `new` keyword use karke 2 mobile objects create aur print karo.
 // Write your code here:
-
+function Mobile(brand, price) {
+    this.brand = brand;
+    this.price = price;
+}
+const mob1 = new Mobile("Ramma", 30000);
+const mob2 = new Mobile("Arav", 450000);
+console.log("Brand :- ", mob1.brand, " Price :- ", mob1.price);
+console.log("Brand :- ", mob2.brand, " Price :- ", mob2.price);
+new Employee("Aman", 20000)
 
 
 // Q9 (Medium):
 // Ek `Employee(name, salary)` constructor function banao jisme ek method `getAnnualSalary()` bhi ho jo `salary * 12` return kare.
 // Write your code here:
-
+function Employee(name, salary) {
+    this.name = name;
+    this.salary = salary;
+    this.getAnnualSalary = () => {
+        console.log("Your Salary Is :- ", salary * 12);
+    }
+}
+const sal = new Employee("Aman", 20000);
+sal.getAnnualSalary();
 
 
 // Q10 (Medium):
@@ -124,7 +128,8 @@ console.log("========================================\n");
 // console.log(p1);
 // console.log(p2);
 // Write your answer here:
-
+//function:{person:rahul}
+// undefined
 
 
 
@@ -320,8 +325,3 @@ console.log("========================================\n");
 // Q30 (Hard):
 // Ek `IDGenerator` class banao jisme ek static property `currentId = 100` aur static method `generateNextId()` ho jo har call par incremented ID (`"ID-101"`, `"ID-102"`, ...) return kare.
 // Write your code here:
-
-
-
-console.log("JavaScript OOP practice questions loaded successfully.");
-console.log("========================================");
