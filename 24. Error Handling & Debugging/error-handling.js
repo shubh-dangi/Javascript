@@ -12,10 +12,6 @@
 // 8. Debugging with Breakpoints (DevTools/VS Code, Call Stack, Watch, Step Over/Into)
 // ==========================================
 
-console.log("========================================");
-console.log("   24. ERROR HANDLING & DEBUGGING");
-console.log("========================================\n");
-
 
 // ==========================================
 // 1. SYNTAX ERRORS
@@ -30,7 +26,6 @@ console.log("--- 1. Syntax Errors ---");
 // const userName = "Shubham;     // SyntaxError: Invalid or unexpected token (Closing quote missing)
 // if (true { console.log("Hi"); } // SyntaxError: Unexpected token '{' (Closing ')' missing)
 // let 123abc = 10;                // SyntaxError: Invalid or unexpected token (Variable digit se start nahi ho sakta)
-
 console.log("Syntax errors code run hone se pehle hi pakad liye jaate hain.\n");
 
 
@@ -48,12 +43,10 @@ let userProfile = undefined;
 // console.log(userProfile.name); // TypeError: Cannot properties of undefined (reading 'name')
 
 // Example 2: Kisi number ko function ki tarah call karna (`TypeError`):
-let age = 25;
-// age(); // TypeError: age is not a function
+let age = 25;// age(); // TypeError: age is not a function
 
 // Example 3: Undeclared variable use karna (`ReferenceError`):
-// console.log(notDeclaredVar); // ReferenceError: notDeclaredVar is not defined
-
+// console.log(notDeclaredVar); // ReferenceError: notDeclaredVar is not defineds
 console.log("Runtime errors execution ke time par aate hain aur crash rokne ke liye try/catch use hota hai.\n");
 
 
@@ -164,7 +157,6 @@ try {
 // Isse hum error ke sath extra useful properties (jaise `statusCode`, `field`, `cause`) bhi attach kar sakte hain.
 
 console.log("\n--- 7. Custom Errors ---");
-
 class ValidationError extends Error {
     constructor(message, statusCode = 400, options = {}) {
         super(message, options); // Parent Error class ko message aur optional `{ cause }` pass kiya
@@ -190,8 +182,7 @@ try {
     }
 }
 
-// `cause` property ka basic example :-
-// Jab ek lower-level error ki wajah se high-level error throw karna ho, to original error ko `cause` mein attach kar sakte hain:
+// `cause` property ka basic example :-Jab ek lower-level error ki wajah se high-level error throw karna ho, to original error ko `cause` mein attach kar sakte hain:
 try {
     try {
         JSON.parse("{ bad data }");
@@ -230,4 +221,3 @@ function calculateTotal(price, qty) {
 }
 
 console.log("Debug test result:", calculateTotal(250, 3)); // 750
-console.log("\n========================================");
