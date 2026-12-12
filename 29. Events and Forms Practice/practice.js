@@ -264,6 +264,15 @@ console.log("========================================\n");
 // Keyboard Event (`keydown` + `event.key`):
 // Ek `<input id="todo-input">` par `keydown` listener lagao. Jab user `"Enter"` key dabaye, to input ki value console par print karke input clear karo.
 // Write your code here:
+const todoInput = document.getElementById("todo-input");
+if (todoInput) {
+    todoInput.addEventListener("keydown", function (event) {
+        if (event.key === "Enter") {
+            console.log(todoInput.value);
+            todoInput.value = "";
+        }
+    });
+}
 
 
 

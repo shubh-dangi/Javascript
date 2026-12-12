@@ -13,10 +13,6 @@
 // 9. Keyboard & Mouse Events (keydown, keyup, click, dblclick, mousedown, mouseup, event.key)
 // ==========================================
 
-console.log("========================================");
-console.log("        28. EVENTS AND FORMS");
-console.log("========================================\n");
-
 
 // ==========================================
 // 1. WHAT ARE EVENTS?
@@ -336,5 +332,3 @@ if (typeof document !== "undefined") {
 } else {
     console.log("Note: Events aur Forms examples browser environment mein `document` object ke sath run hote hain.");
 }
-
-console.log("\n========================================");
