@@ -13,17 +13,13 @@
 // 9. DOM Traversal (parentElement, children, firstElementChild, lastElementChild, next/previousElementSibling)
 // ==========================================
 
-console.log("========================================");
-console.log("   26. DOM (DOCUMENT OBJECT MODEL)");
-console.log("========================================\n");
-
 
 // ==========================================
 // 1. WHAT IS DOM?
 // ==========================================
 // DOM (Document Object Model) :- Jab browser ek HTML page ko load karta hai, to wo poore HTML document ko ek JavaScript Object tree ke roop mein convert kar deta hai. Isi tree-like object structure ko DOM kehte hain.
 // - JavaScript isi `document` object ke through HTML elements ko read, change, add ya delete kar sakta hai.
-//
+
 // HTML Source vs DOM Representation :-
 // - HTML Source: Wo static `.html` file jo aapne code editor mein likhi hai.
 // - DOM: Browser ki memory mein bana hua live object model. Agar JS se koi element change ya add kiya jaye, to DOM update ho jata hai (HTML source file change nahi hoti).
@@ -111,19 +107,15 @@ if (typeof document !== "undefined") {
     // ==========================================
     // Sample HTML:
     // <div id="box">Hello <span style="display:none">Hidden</span> World</div>
-
     const box = document.getElementById("box");
 
-    // (A) textContent :-
-    // Element ke andar ka SAARA text deta/badalta hai (hidden text bhi include karta hai, CSS ignore karta hai). Fast aur safe hai.
+    // (A) textContent :-Element ke andar ka SAARA text deta/badalta hai (hidden text bhi include karta hai, CSS ignore karta hai). Fast aur safe hai.
     console.log("textContent:", box?.textContent); // "Hello Hidden World"
 
-    // (B) innerText :-
-    // Sirf VISIBLE text deta/badalta hai (CSS styling jaise `display: none` ko respect karta hai).
+    // (B) innerText :-Sirf VISIBLE text deta/badalta hai (CSS styling jaise `display: none` ko respect karta hai).
     console.log("innerText  :", box?.innerText);   // "Hello World"
 
-    // (C) innerHTML :-
-    // Text ke sath HTML tags ko bhi parse aur render karta hai.
+    // (C) innerHTML :-Text ke sath HTML tags ko bhi parse aur render karta hai.
     if (box) {
         box.innerHTML = "<strong>Updated</strong> Content";
     }
@@ -253,5 +245,3 @@ if (typeof document !== "undefined") {
 } else {
     console.log("Note: DOM examples browser environment mein `document` object ke sath run hote hain.");
 }
-
-console.log("\n========================================");
